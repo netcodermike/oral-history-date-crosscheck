@@ -1,0 +1,29 @@
+{
+  "claims": [
+    {
+      "event": "hall-opening",
+      "source": "interview",
+      "date": "1975-05"
+    },
+    {
+      "event": "workshop-move",
+      "source": "photograph",
+      "date": "1981-08-04"
+    },
+    {
+      "event": "hall-opening",
+      "source": "newsletter",
+      "date": "1975"
+    },
+    {
+      "event": "hall-opening",
+      "source": "minute-book",
+      "date": "1975-05-10..1975-06"
+    },
+    {
+      "event": "workshop-move",
+      "source": "interview",
+      "date": "1981-07"
+    }
+  ]
+}

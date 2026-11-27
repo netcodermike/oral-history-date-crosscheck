@@ -1,0 +1,61 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "event_count": 2,
+    "events_with_conflicts": 1,
+    "events": [
+      {
+        "event_id": "hall-opening",
+        "claim_count": 3,
+        "shared_window": {
+          "earliest": "1975-05-10",
+          "latest": "1975-05-31"
+        },
+        "dates": [
+          {
+            "source": "newsletter",
+            "earliest": "1975-01-01",
+            "latest": "1975-12-31"
+          },
+          {
+            "source": "interview",
+            "earliest": "1975-05-01",
+            "latest": "1975-05-31"
+          },
+          {
+            "source": "minute-book",
+            "earliest": "1975-05-10",
+            "latest": "1975-06-30"
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "event_id": "workshop-move",
+        "claim_count": 2,
+        "shared_window": null,
+        "dates": [
+          {
+            "source": "interview",
+            "earliest": "1981-07-01",
+            "latest": "1981-07-31"
+          },
+          {
+            "source": "photograph",
+            "earliest": "1981-08-04",
+            "latest": "1981-08-04"
+          }
+        ],
+        "conflicts": [
+          {
+            "earlier_source": "interview",
+            "later_source": "photograph"
+          }
+        ]
+      }
+    ]
+  }
+}
